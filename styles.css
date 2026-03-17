@@ -1,0 +1,29 @@
+body {
+  background-color: #f5f1ea;
+  font-family: Arial, sans-serif;
+  color: #2f2f2f;
+}
+
+.descripcion {
+  color: #5c5c5c;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.tarjeta-pelicula {
+  height: 100%;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  background-color: #fffdf9;
+}
+
+.tarjeta-pelicula img {
+  height: 420px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 1.2rem;
+}
